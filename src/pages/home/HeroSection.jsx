@@ -34,13 +34,14 @@ export default function WelcomeSection() {
       {/* Content */}
       <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28 md:pt-32 pb-16 sm:pb-20 text-left">
         <div className="max-w-4xl">
-          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-serif text-white mb-4 sm:mb-6 leading-tight mt-3">
+          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-serif text-white mb-4 sm:mb-6 leading-tight md:mt-30">
             Standing With You in Every Moment.
         
           </h1>
 
-      <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 mb-6 sm:mb-8 max-w-2xl">
-  We provide compassionate 24/7 funeral support with dignity and care.
+      <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 mb-6 sm:mb-5 max-w-2xl ">
+We provide compassionate 24/7 funeral support, ensuring dignity, care, and comfort for you and your loved ones during difficult times.
+
 </p>
 
 
