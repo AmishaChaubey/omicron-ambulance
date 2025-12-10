@@ -4,44 +4,45 @@ import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
 export default function Testimonials() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [cardsPerView, setCardsPerView] = useState(2);
-const testimonials = [
-  {
-    name: "RAJESH KUMAR",
-    text: "Their freezer box service is reliable and well-maintained. The team handles everything respectfully.",
-    rating: 5,
-    role: "Service Partner"
-  },
-  {
-    name: "GAURAV SINGH",
-    text: "During our difficult time, they provided a freezer box quickly and professionally. Truly grateful.",
-    rating: 5,
-    role: "Family Member"
-  },
-  {
-    name: "ABBAS RAMPURAWALA",
-    text: "The freezer box quality and timely delivery brought us peace of mind. Exceptional service.",
-    rating: 5,
-    role: "Client"
-  },
-  {
-    name: "PRIYA SHARMA",
-    text: "They handled everything with dignity and care. The preservation service was excellent.",
-    rating: 5,
-    role: "Family Member"
-  },
-  {
-    name: "DR. VIKRAM PATEL",
-    text: "A dependable service that maintains proper hygiene and preservation standards. Highly recommended.",
-    rating: 5,
-    role: "Medical Professional"
-  },
-  {
-    name: "ANJALI MEHTA",
-    text: "The team arrived on time and provided a well-maintained freezer box. Very supportive service.",
-    rating: 5,
-    role: "Client"
-  }
-];
+
+  const testimonials = [
+    {
+      name: "MEENA PATEL",
+      text: "When we lost my father, their team responded within 30 minutes. The freezer box was immaculate and their staff handled everything with such dignity. It brought comfort during our most difficult time.",
+      rating: 5,
+      role: "Family Member"
+    },
+    {
+      name: "DR. SANJAY VERMA",
+      text: "As a medical professional, I'm impressed by their hygiene standards and preservation techniques. They maintain proper protocols while showing genuine compassion to grieving families.",
+      rating: 5,
+      role: "Medical Professional"
+    },
+    {
+      name: "FATIMA BEGUM",
+      text: "They respected our religious traditions throughout the process. The team was knowledgeable about our customs and ensured everything was handled according to our beliefs. Very grateful for their sensitivity.",
+      rating: 5,
+      role: "Client"
+    },
+    {
+      name: "ROHIT SHARMA",
+      text: "The freezer box rental service was exceptional - clean, well-maintained, and delivered promptly. Their 24/7 availability made a huge difference when we needed help urgently at 3 AM.",
+      rating: 5,
+      role: "Service Partner"
+    },
+    {
+      name: "ANJALI KAPOOR",
+      text: "From transportation to documentation, they handled every aspect professionally. Their staff showed such kindness and patience with our elderly family members during the arrangements.",
+      rating: 5,
+      role: "Family Member"
+    },
+    {
+      name: "MICHAEL THOMAS",
+      text: "I've recommended their services to three other families now. Their consistent quality and compassionate approach make them stand out. They truly understand what families need during loss.",
+      rating: 5,
+      role: "Community Leader"
+    }
+  ];
 
   const nextSlide = () => {
     setCurrentIndex((prev) => (prev + 1) % testimonials.length);
@@ -87,7 +88,7 @@ const testimonials = [
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center w-14 h-14 bg-gray-700 rounded-full mb-3">
+          <div className="inline-flex items-center justify-center w-14 h-14 bg-gradient-to-r from-[#587dff] to-[#1f40b8] rounded-full mb-3">
             <Quote className="w-6 h-6 text-white" />
           </div>
           <h2 className="text-3xl font-bold text-gray-800 mb-3 font-serif">Client Experiences</h2>
@@ -124,7 +125,7 @@ const testimonials = [
                 
                 {/* Avatar and info */}
                 <div className="flex items-start mb-4 relative z-10">
-                  <div className="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3 flex-shrink-0">
+                  <div className="w-12 h-12 bg-gradient-to-r from-[#587dff] to-[#1f40b8] rounded-full flex items-center justify-center text-white font-bold text-sm mr-3 flex-shrink-0">
                     {getInitials(testimonial.name)}
                   </div>
                   <div className="flex-1">
@@ -140,7 +141,7 @@ const testimonials = [
                 </div>
 
                 {/* Testimonial text */}
-                <p className="text-gray-700 text-sm leading-relaxed relative z-10">
+                <p className="text-[#67dcff] text-sm leading-relaxed relative z-10">
                   "{testimonial.text}"
                 </p>
 
@@ -166,8 +167,6 @@ const testimonials = [
             />
           ))}
         </div>
-
-        
       </div>
     </div>
   );

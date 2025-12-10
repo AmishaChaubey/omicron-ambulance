@@ -24,36 +24,69 @@ export default function ContactPage() {
     {
       icon: PhoneCall,
       title: '24/7 Support Line',
-      detail: '+91 9311974035',
+      detail: '+91 9211975057',
       subdDetail: 'Available Round the Clock',
-      color: 'from-gray-700 to-gray-900'
+      color: '  bg-gradient-to-r from-[#67dcff] to-[#587dff]'
     },
     {
       icon: Mail,
       title: 'Email Support',
-      detail: 'noidafreezerbox137@gmail.com',
+      detail: 'info@vinayambulance.in',
       subdDetail: 'Quick Response Guaranteed',
-      color: 'from-gray-700 to-gray-900'
+      color: '  bg-gradient-to-r from-[#67dcff] to-[#587dff]'
     },
     {
       icon: MapPin,
       title: 'Our Location',
       detail: 'Galaxy Diamond Plaza',
       subdDetail: 'Sec-4, Greater Noida, UP 201009',
-      color: 'from-gray-700 to-gray-900'
+      color: '  bg-gradient-to-r from-[#67dcff] to-[#587dff]'
     }
   ];
 
-  const faqs = [
-    { question: 'What freezer box sizes do you offer?', answer: 'We provide multiple freezer box sizes to accommodate different needs - from compact 4ft boxes for home use to larger 6ft and 7ft commercial-grade units.' },
-    { question: 'How quickly can you deliver a freezer box?', answer: 'We offer same-day delivery across Noida, Greater Noida, and Delhi NCR. Emergency requests are prioritized.' },
-    { question: 'What is included in the rental service?', answer: 'Our rental includes delivery, installation, temperature monitoring, and pickup with 24/7 support.' },
-    { question: 'Do you serve areas outside Greater Noida?', answer: 'Yes, we serve Noida, Greater Noida, Ghaziabad, Delhi, Faridabad, and other NCR regions.' },
-    { question: 'What temperature do the freezer boxes maintain?', answer: 'They maintain -10°C to -25°C with digital displays and alerts.' },
-    { question: 'Are the freezer boxes regularly sanitized?', answer: 'Yes, sanitized with hospital-grade disinfectants before each use.' },
-    { question: 'What payment methods do you accept?', answer: 'Cash, UPI, cards, and bank transfers.' },
-    { question: 'Is there a minimum rental period?', answer: 'Yes, rentals start from 24 hours with flexible durations.' }
-  ];
+const faqs = [
+  { 
+    question: 'What is a freezer box and why is it used?', 
+    answer: 'A freezer box is a temperature-controlled unit used to preserve a deceased person for several hours or days. It maintains low temperatures to prevent decomposition, especially during funeral arrangements or long-distance transport.' 
+  },
+  { 
+    question: 'How fast can you arrange a freezer box on rent?', 
+    answer: 'We provide immediate delivery, usually within 30–60 minutes across Noida, Greater Noida, and Delhi NCR. Emergency freezer box service is available 24/7.' 
+  },
+  { 
+    question: 'Are your freezer boxes suitable for home use?', 
+    answer: 'Yes, all our mortuary freezer boxes are compact, safe, and designed for home installation. Our team handles complete setup and ensures proper functioning.' 
+  },
+  { 
+    question: 'Do you provide trained staff for installation?', 
+    answer: 'Yes, our trained professionals deliver, install, and test the freezer box to ensure stable temperature and smooth operation.' 
+  },
+  { 
+    question: 'What are the available freezer box sizes?', 
+    answer: 'We offer 4ft, 6ft, and 7ft stainless-steel freezer boxes suitable for both residential and hospital use.' 
+  },
+  { 
+    question: 'Are the freezer boxes sanitized before use?', 
+    answer: 'Absolutely. Every freezer box is thoroughly sanitized with medical-grade disinfectants and inspected before delivery.' 
+  },
+  { 
+    question: 'Do you offer transportation along with freezer box service?', 
+    answer: 'Yes, we also provide ambulance and dead body transportation services for local and outstation travel.' 
+  },
+  { 
+    question: 'What areas do you deliver to?', 
+    answer: 'We serve all regions of Noida, Greater Noida, Ghaziabad, Delhi, Faridabad, Gurugram, and nearby NCR locations.' 
+  },
+  { 
+    question: 'How do I book a freezer box on rent?', 
+    answer: 'You can book instantly by calling our 24/7 helpline. We offer quick assistance, transparent pricing, and doorstep delivery.' 
+  },
+  { 
+    question: 'What payment options are available?', 
+    answer: 'We accept all modes of payment including UPI, cash, bank transfer, and card payments.' 
+  }
+];
+
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -87,14 +120,14 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="relative overflow-hidden text-white mt-15 h-96 md:h-[500px]">
-        <div className="absolute inset-0 bg-cover bg-center bg-fixed" style={{ backgroundImage: "url('/banner8.png')" }}>
+      <div className="relative overflow-hidden text-white mt-15 h-96 min-h-screen">
+        <div className="absolute inset-0 bg-cover bg-center bg-fixed" style={{ backgroundImage: "url('/omicron banner/7.png')" }}>
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
         </div>
 
         <div className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"}`}>
           <div className="w-full text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif drop-shadow-lg">Contact Us</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif drop-shadow-lg">Contact <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]'>Us</span> </h1>
             <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">We’re Here to Help—Contact Us Anytime</p>
           </div>
         </div>
@@ -165,7 +198,7 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <button type="submit" className="w-full bg-gradient-to-r from-gray-800 to-gray-900 text-white py-4 px-6 rounded-xl font-semibold hover:from-black hover:to-gray-900 transition-all flex items-center justify-center gap-2">
+              <button type="submit" className="w-full bg-  bg-gradient-to-r from-[#67dcff] to-[#587dff] text-white py-4 px-6 rounded-xl font-semibold hover:from-black hover:to-gray-900 transition-all flex items-center justify-center gap-2">
                 <Send className="w-5 h-5" />
                 Send Message
               </button>
@@ -173,7 +206,7 @@ export default function ContactPage() {
           </div>
 
           <div className={`bg-gradient-to-br from-white to-gray-50 rounded-3xl shadow-2xl overflow-hidden border border-gray-100 transition-all ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
-            <div className="p-6 bg-gradient-to-r from-gray-800 to-gray-900">
+            <div className="p-6 bg-  bg-gradient-to-r from-[#67dcff] to-[#587dff]">
               <h3 className="text-2xl font-bold text-white mb-2">Visit Our Office</h3>
               <p className="text-gray-300 text-sm">Galaxy Diamond Plaza, Sector-4, Greater Noida</p>
             </div>
@@ -184,7 +217,7 @@ export default function ContactPage() {
 
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4  font-serif">Frequently Asked <span className='text-gray-800'>Questions</span></h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4  font-serif">Frequently Asked <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]'>Questions</span></h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">Everything you need to know about our freezer box rental services</p>
         </div>
 
@@ -195,7 +228,7 @@ export default function ContactPage() {
                 <h3 className="font-bold text-lg text-gray-900 flex-1">{faq.question}</h3>
                 <ChevronDown className={`w-6 h-6 text-gray-800 transition-transform ${openFaq === index ? 'rotate-180' : ''}`} />
               </button>
-              <div className={`px-6 pb-6 text-gray-700 transition-all overflow-hidden ${openFaq === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>{faq.answer}</div>
+              <div className={`px-6 pb-6text-gray-700 transition-all overflow-hidden ${openFaq === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>{faq.answer}</div>
             </div>
           ))}
         </div>

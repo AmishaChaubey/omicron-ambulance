@@ -3,7 +3,7 @@ import { FiPhone } from 'react-icons/fi'; // Feather phone icon
 
 const CallIcon = () => {
   const handleCallClick = () => {
-    const phoneNumber = '919311974035';
+    const phoneNumber = '919211975057';
     window.location.href = `tel:${phoneNumber}`;
   };
 

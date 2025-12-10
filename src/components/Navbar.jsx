@@ -67,16 +67,16 @@ export default function FuneralNavbar() {
   return (
     <nav className="bg-white fixed w-full top-0 z-50 shadow-md border-b border-gray-200">
       {/* Top Info Bar */}
-      <div className="bg-gray-800 text-white text-xs border-b border-gray-300 hidden sm:block">
+      <div className="bg-gradient-to-r from-[#587dff] to-[#1f40b8] text-white text-xs border-b border-gray-300 hidden sm:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-between items-center gap-2 sm:gap-0">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
             <div className="flex items-center gap-1">
               <Phone className="w-3 h-3" />
-              <span className="text-xs sm:text-sm">+91 9311974035</span>
+              <span className="text-xs sm:text-sm">+91 9211975057</span>
             </div>
             <div className="flex items-center gap-1">
               <Mail className="w-3 h-3" />
-              <span className="text-xs sm:text-sm">noidafreezerbox137@gmail.com</span>
+              <span className="text-xs sm:text-sm">info@vinayambulance.in</span>
             </div>
           </div>
           <div className="flex items-center gap-1">
@@ -91,41 +91,41 @@ export default function FuneralNavbar() {
         <div className="flex justify-between items-center h-16 sm:h-20">
 
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-32 h-12 sm:w-48 sm:h-16 overflow-hidden">
-              <img src="/logo-am1.png" alt="Logo" className="w-full h-full object-contain" />
+            <div className="w-32 h-12 sm:w-68 sm:h-16 overflow-hidden">
+              <img src="/Omicron.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
           </Link>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
             <Link to="/" onClick={() => setActiveLink('home')}
-              className={`text-sm font-medium ${activeLink === 'home' ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'}`}>
+              className={`text-lg font-medium ${activeLink === 'home' ? 'text-[#587dff]' : 'text-[#3a5edf] hover:text-[#1f40b8]'}`}>
               Home
             </Link>
 
             <Link to="/about" onClick={() => setActiveLink('about')}
-              className={`text-sm font-medium ${activeLink === 'about' ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'}`}>
+              className={`text-lg font-medium ${activeLink === 'about' ? 'text-[#587dff]' : 'text-[#587dff] hover:text-[#1f40b8]'}`}>
               About Us
             </Link>
 
             <Link to="/services" onClick={() => setActiveLink('services')}
-              className={`text-sm font-medium ${activeLink === 'services' ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'}`}>
+              className={`text-lg font-medium ${activeLink === 'services' ? 'text-[#587dff]' : 'text-[#587dff] hover:text-[#1f40b8]'}`}>
               Services
             </Link>
 
             <Link to="/blog" onClick={() => setActiveLink('blog')}
-              className={`text-sm font-medium ${activeLink === 'blog' ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'}`}>
+              className={`text-lg font-medium ${activeLink === 'blog' ? 'text-[#587dff]' : 'text-[#587dff] hover:text-[#1f40b8]'}`}>
               Blog
             </Link>
 
             <Link to="/contact" onClick={() => setActiveLink('contact')}
-              className={`text-sm font-medium ${activeLink === 'contact' ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'}`}>
+              className={`text-lg font-medium ${activeLink === 'contact' ? 'text-[#587dff]' : 'text-[#587dff] hover:text-[#1f40b8]'}`}>
               Contact
             </Link>
 
             <button
               onClick={() => setIsModalOpen(true)}
-              className="bg-gradient-to-r from-gray-700 to-gray-900 text-white px-3 sm:px-5 py-2 rounded-lg flex items-center gap-2 shadow-md text-xs sm:text-sm"
+              className="bg-gradient-to-r from-[#587dff] to-[#67dcff] text-white px-3 sm:px-5 py-2 rounded-lg flex items-center gap-2 shadow-md text-xs sm:text-sm"
             >
               <Phone className="w-4 h-4" /> <span className="hidden sm:inline">Book Now</span>
             </button>
@@ -134,7 +134,7 @@ export default function FuneralNavbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-gray-600 hover:text-gray-900 p-1"
+            className="md:hidden text-[#587dff] hover:text-[#1f40b8] p-1"
           >
             {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -145,15 +145,15 @@ export default function FuneralNavbar() {
       {/* Mobile Menu */}
       <div className={`md:hidden bg-white transition-all duration-300 overflow-hidden border-b border-gray-300 ${isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
         <div className="px-4 py-4 space-y-2">
-          <Link to="/" onClick={() => setIsOpen(false)} className="block text-gray-600 hover:text-gray-900 py-2">Home</Link>
-          <Link to="/about" onClick={() => setIsOpen(false)} className="block text-gray-600 hover:text-gray-900 py-2">About Us</Link>
-          <Link to="/services" onClick={() => setIsOpen(false)} className="block text-gray-600 hover:text-gray-900 py-2">Services</Link>
-          <Link to="/blog" onClick={() => setIsOpen(false)} className="block text-gray-600 hover:text-gray-900 py-2">Blog</Link>
-          <Link to="/contact" onClick={() => setIsOpen(false)} className="block text-gray-600 hover:text-gray-900 py-2">Contact</Link>
+          <Link to="/" onClick={() => setIsOpen(false)} className="block text-[#587dff] hover:text-[#1f40b8] py-2">Home</Link>
+          <Link to="/about" onClick={() => setIsOpen(false)} className="block text-[#587dff] hover:text-[#1f40b8] py-2">About Us</Link>
+          <Link to="/services" onClick={() => setIsOpen(false)} className="block text-[#587dff] hover:text-[#1f40b8] py-2">Services</Link>
+          <Link to="/blog" onClick={() => setIsOpen(false)} className="block text-[#587dff] hover:text-[#1f40b8] py-2">Blog</Link>
+          <Link to="/contact" onClick={() => setIsOpen(false)} className="block text-[#587dff] hover:text-[#1f40b8] py-2">Contact</Link>
 
           <button
             onClick={() => { setIsModalOpen(true); setIsOpen(false); }}
-            className="w-full bg-gradient-to-r from-gray-700 to-gray-900 text-white px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 shadow-md mt-4"
+            className="w-full bg-gradient-to-r from-[#587dff] to-[#67dcff] text-white px-6 py-3 rounded-lg font-medium flex items-center justify-center gap-2 shadow-md mt-4"
           >
             <Phone className="w-5 h-5" /> Book Now
           </button>

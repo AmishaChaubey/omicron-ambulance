@@ -8,7 +8,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-br from-slate-900 to-slate-800 text-white relative overflow-hidden">
+    <footer className="bg-[#1f40b8] text-white relative overflow-hidden">
       {/* Decorative background elements */}
       <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl"></div>
       <div className="absolute bottom-0 left-0 w-64 h-64 bg-teal-500/10 rounded-full blur-3xl"></div>
@@ -21,7 +21,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <Link to="/" className="inline-block mb-5">
-              <img className='h-16 object-contain' src='/logo-am2.jpg' alt="MediCare Ambulance Logo" />
+              <h2 className='font-bold text-xl'>Omicron Deadbody freezerbox On Rent & Funeral service</h2>
             </Link>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Providing emergency medical services with compassion, speed, and professionalism. 
@@ -107,8 +107,8 @@ const Footer = () => {
                 <div className="w-8 h-8 bg-blue-600/20 rounded-full flex items-center justify-center flex-shrink-0">
                   <FaPhoneAlt className="text-sm text-blue-400" />
                 </div>
-                <a href="tel:5551234567" className="text-gray-300 hover:text-white transition-colors">
-                  (+91) 9311974035
+                <a href="tel:9211975057" className="text-gray-300 hover:text-white transition-colors">
+                  (+91) 9211975057
                 </a>
               </div>
               
@@ -117,7 +117,7 @@ const Footer = () => {
                   <FaEnvelope className="text-sm text-blue-400" />
                 </div>
                 <a href="mailto:emergency@medicareambulance.com" className="text-gray-300 hover:text-white transition-colors">
-                  noidafreezerbox137@gmail.com
+                  info@vinayambulance
                 </a>
               </div>
               

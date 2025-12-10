@@ -1,97 +1,56 @@
 import { Link } from "react-router-dom";
 
 export default function CallToAction() {
-  const colors = {
-    primary: '#FFFFFF',
-    secondary: '#F3F4F6',
-    accent: '#E5E7EB',
-    glow: 'rgba(255, 255, 255, 0.25)',
-    dark: '#111827',
-    light: '#FFFFFF',
-    medium: '#D1D5DB'
-  };
-
   return (
     <section
-      className="relative w-full overflow-hidden py-8 transition-all duration-500"
+      className="relative w-full overflow-hidden py-16 sm:py-20 lg:py-24"
       style={{
-        background: `linear-gradient(135deg, #1F2937 0%, #374151 100%)`,
+        background: `linear-gradient(135deg, #587dff 0%, #67dcff 100%)`,
       }}
     >
-      {/* Subtle animated background */}
-      <div className="absolute inset-0 opacity-5">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `radial-gradient(circle at 20% 50%, ${colors.primary} 0%, transparent 50%)`,
-          }}
-        ></div>
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `radial-gradient(circle at 80% 80%, ${colors.primary} 0%, transparent 50%)`,
-          }}
-        ></div>
+      {/* Subtle Pattern Overlay */}
+      <div className="absolute inset-0 opacity-10">
+        <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" strokeWidth="1"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
       </div>
 
-      <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="flex flex-col lg:flex-row gap-8 items-center">
-          {/* Left side visual */}
-          <div className="w-full lg:w-2/5 flex justify-center">
-            <div className="relative group">
-
-              <div
-                className="absolute -inset-3 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-lg"
-                style={{ backgroundColor: colors.glow }}
-              ></div>
-
-              <div className="relative bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/20">
-                <img
-                  className="w-48 h-48 lg:w-56 lg:h-56 object-contain transition-transform duration-500 group-hover:scale-105"
-                  src="/blog-img/10.jpg"
-                  alt="Freezer Box Service"
-                />
-              </div>
-
-              <div
-                className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 px-4 py-1 rounded-full text-gray-800 font-bold text-sm shadow-md"
-                style={{ backgroundColor: colors.primary }}
-              >
-                🕊️ Dignity Preserved
-              </div>
-            </div>
-          </div>
-
-          {/* Right content */}
-          <div className="w-full lg:w-3/5 text-white flex flex-col items-center lg:items-start text-center lg:text-left">
-
-            <div className="inline-flex items-center px-4 py-1 rounded-full text-xs font-bold bg-white/10 backdrop-blur-md border border-white/30 mb-3">
+        {/* Reversed Layout: Content on Left, Image on Right */}
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-center">
+          
+          {/* Right Content */}
+          <div className="w-full lg:w-1/2 text-white flex flex-col items-center lg:items-start text-center lg:text-left">
+            
+            {/* New Badge */}
+            <div className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold bg-white/20 backdrop-blur-sm border border-white/30 mb-4">
               <span className="w-2 h-2 rounded-full mr-2 bg-white animate-pulse"></span>
               24/7 PRESERVATION SERVICE
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight mb-3">
-              <span className="text-white">Dignified</span> Preservation Services
+            {/* New Title */}
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+              Preserving Dignity, <span className="font-serif">Providing Care</span>
             </h2>
 
-            <p className="text-gray-300 text-base leading-relaxed mb-5 max-w-lg">
-              Compassionate freezer box services ensuring dignified preservation with utmost respect and care.
+            {/* New Description */}
+            <p className="text-white/90 text-base sm:text-lg leading-relaxed mb-8">
+              In your time of need, our compassionate team provides professional and respectful freezer box services, ensuring dignified preservation for your loved ones.
             </p>
 
-            {/* Buttons */}
-            <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+            {/* New Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <Link to="/services">
-                <button
-                  className="group px-6 py-2.5 rounded-lg font-bold text-gray-800 transition-all duration-500 transform hover:scale-105 flex items-center justify-center w-full sm:w-auto"
-                  style={{
-                    backgroundColor: colors.primary,
-                    boxShadow: `0 4px 15px ${colors.glow}`
-                  }}
-                >
+                <button className="group w-full sm:w-auto bg-white text-[#587dff] px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center justify-center">
                   Learn More
                   <svg
-                    className="ml-2 w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"
+                    className="ml-2 w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -102,49 +61,60 @@ export default function CallToAction() {
               </Link>
 
               <Link to="/contact">
-                <button
-                  className="group px-6 py-2.5 rounded-lg font-bold transition-all duration-500 transform hover:scale-105 border-2 flex items-center justify-center w-full sm:w-auto"
-                  style={{
-                    borderColor: colors.primary,
-                    color: colors.primary,
-                    backgroundColor: 'transparent'
-                  }}
-                  onMouseEnter={(e) => {
-                    e.target.style.backgroundColor = colors.primary;
-                    e.target.style.color = '#1F2937';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.target.style.backgroundColor = 'transparent';
-                    e.target.style.color = colors.primary;
-                  }}
-                >
+                <button className="group w-full sm:w-auto border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-[#587dff] transition-all duration-300 flex items-center justify-center">
                   📅 Book Service
                 </button>
               </Link>
             </div>
 
-            {/* Trust Indicators */}
-            <div className="flex gap-4 mt-4 text-gray-300 text-xs">
+            {/* Trust Indicators - Unchanged but fit well */}
+            <div className="flex flex-wrap gap-4 mt-8 text-white/80 text-sm">
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-5 h-5 mr-2 text-white" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
-                Certified
+                Certified Service
               </div>
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-5 h-5 mr-2 text-white" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clipRule="evenodd" />
                 </svg>
                 24/7 Available
               </div>
               <div className="flex items-center">
-                <svg className="w-4 h-4 mr-1 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="w-5 h-5 mr-2 text-white" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z" />
                 </svg>
-                Professional
+                Professional Team
               </div>
             </div>
+          </div>
 
+          {/* Left side visual */}
+          <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
+            <div className="relative group">
+              
+              {/* New Hover Glow Effect */}
+              <div
+                className="absolute -inset-4 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-500 blur-2xl rounded-2xl"
+              ></div>
+
+              {/* New Image Card */}
+              <div className="relative bg-white rounded-2xl p-6 shadow-2xl transition-transform duration-500 group-hover:-translate-y-3">
+                <img
+                  className="w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 object-contain"
+                  src="/blog-img/10.jpg"
+                  alt="Freezer Box Service"
+                />
+              </div>
+
+              {/* New Badge */}
+              <div
+                className="absolute -bottom-4 right-4 left-4 transform -translate-x-0 px-4 py-2 rounded-lg text-white font-bold text-sm shadow-lg bg-gray-900 text-center"
+              >
+                🕊️ Dignity Preserved
+              </div>
+            </div>
           </div>
         </div>
       </div>

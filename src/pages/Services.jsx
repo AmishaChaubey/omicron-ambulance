@@ -81,25 +81,25 @@ export default function ServicesPage() {
       title: 'Initial Contact',
       description: 'Reach out to our compassionate team',
       icon: Phone,
-      bg: 'bg-blue-50',
+      bg: 'bg-gradient-to-r from-[#67dcff] to-[#587dff]',
     },
     {
       title: 'Service Planning',
       description: 'Personalized arrangements discussion',
       icon: Clock,
-      bg: 'bg-purple-50',
+      bg: 'bg-gradient-to-r from-[#67dcff] to-[#587dff]',
     },
     {
       title: 'Service Execution',
       description: 'Dignified service delivery',
       icon: Activity,
-      bg: 'bg-pink-50',
+      bg: 'bg-gradient-to-r from-[#67dcff] to-[#587dff]',
     },
     {
       title: 'Final Support',
       description: 'Complete assistance through farewell',
       icon: Heart,
-      bg: 'bg-indigo-50',
+      bg: 'bg-gradient-to-r from-[#67dcff] to-[#587dff]',
     },
   ];
 
@@ -116,10 +116,10 @@ export default function ServicesPage() {
         </div>
 
         {/* Content */}
-        <div className="relative overflow-hidden text-white mt-15 h-96 md:h-[500px]">
+        <div className="relative overflow-hidden text-white mt-15 h-96 min-h-screen">
           {/* Background Image with Parallax Effect */}
           <div 
-            className="absolute inset-0 bg-cover bg-center bg-fixed"
+            className="absolute inset-0 bg-cover bg-center bg-fixed "
             style={{ backgroundImage: "url('/banner12.png')" }}
           >
             <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
@@ -132,7 +132,7 @@ export default function ServicesPage() {
           >
             <div className="w-full text-center">
               <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
-                Our Services
+                Our <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]'>Services</span>
               </h1>
 
               <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
@@ -146,8 +146,8 @@ export default function ServicesPage() {
       {/* Services Section - Grid with Centered Last Card */}
       <div className="max-w-7xl mx-auto px-6 py-20">
         <div className={`text-center mb-16 transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-          <h2 className="text-4xl font-bold text-gray-900 mb-4  font-serif">Our <span className="text-gray-600">Services</span></h2>
-                                    <motion.div className="w-24 h-1 bg-gray-800 mx-auto mb-3 mt-1"></motion.div>
+          <h2 className="text-4xl font-bold text-gray-900 mb-4  font-serif">Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">Services</span></h2>
+                                    <motion.div className="w-24 h-1  bg-gradient-to-r from-[#67dcff] to-[#587dff] mx-auto mb-3 mt-1"></motion.div>
 
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Comprehensive support services to help you navigate this difficult time
@@ -208,7 +208,7 @@ export default function ServicesPage() {
       </div>
 
       {/* Service Details - New Design */}
-      <div className="bg-gradient-to-br from-gray-50 to-white py-20">
+      <div className="bg-gradient-to-br from-g to-white py-20">
         <div className="max-w-7xl mx-auto px-6">
           <div
             className={`bg-white rounded-3xl shadow-xl overflow-hidden transform transition-all duration-1000 ${
@@ -220,7 +220,7 @@ export default function ServicesPage() {
               {/* Left Side - Visual */}
               <div className="relative h-64 md:h-auto">
                 <div
-                  className="absolute inset-0 bg-gradient-to-br opacity-90"
+                  className="absolute inset-0 bg-gradient-to-r from-[#67dcff] to-[#587dff] opacity-90"
                   style={{ backgroundColor: services[activeService].color }}
                 ></div>
 
@@ -259,7 +259,7 @@ export default function ServicesPage() {
                 </div>
 
           <Link to="/contact">
-  <button className="inline-flex items-center px-4 sm:px-6 py-2.5 sm:py-3 bg-gradient-to-r from-gray-700 to-gray-900 text-white text-sm sm:text-base font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300 w-full sm:w-auto justify-center">
+  <button className="inline-flex items-center px-4 sm:px-6 py-2.5 sm:py-3 bg-gradient-to-r from-[#67dcff] to-[#587dff] text-white text-sm sm:text-base font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300 w-full sm:w-auto justify-center">
     Request This Service
     <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
   </button>
@@ -274,7 +274,7 @@ export default function ServicesPage() {
       {/* Process Section - New Design */}
   <div className="max-w-7xl mx-auto px-6 py-20">
   <div className={`text-center mb-16 transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
-    <h2 className="text-4xl font-bold text-gray-900 mb-4  font-serif">How We <span className="text-gray-600">Support You</span></h2>
+    <h2 className="text-4xl font-bold text-gray-900 mb-4  font-serif">How We <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">Support You</span></h2>
     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
       Our caring team is here to guide you through every step
     </p>
@@ -318,7 +318,7 @@ export default function ServicesPage() {
               Contact us anytime for compassionate support and professional funeral services
             </p>
             <Link to="/contact">
-              <button className="px-8 py-4 bg-gradient-to-r from-gray-700 to-gray-900 text-white font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+              <button className="px-8 py-4 bg-gradient-to-r from-[#67dcff] to-[#587dff] text-white font-semibold rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-300">
                 Get In Touch
               </button>
             </Link>

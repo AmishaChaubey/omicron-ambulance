@@ -21,7 +21,7 @@ export default function BlogDetail() {
           <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist or has been removed.</p>
           <button
             onClick={() => navigate("/blog")}
-            className="px-8 py-3 bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition-colors duration-300 flex items-center justify-center gap-2 mx-auto"
+            className="px-8 py-3 bg-gradient-to-r from-[#587dff] to-[#1f40b8] text-white rounded-lg hover:bg-gray-700 transition-colors duration-300 flex items-center justify-center gap-2 mx-auto"
           >
             <ArrowLeft size={18} />
             Back to Blog
@@ -86,22 +86,22 @@ export default function BlogDetail() {
 
             {/* Blog Content */}
             <div className="prose prose-lg max-w-none prose-headings:text-gray-800 prose-p:text-gray-600 prose-a:text-red-600">
-              <p className="text-lg text-gray-700 leading-relaxed">
+              <p className="text-lg text-[#67dcff] leading-relaxed">
                 {blog.content}
               </p>
               
               {/* Additional content sections for demonstration */}
               <h2 className="mt-10 mb-4 text-2xl font-bold text-gray-800">Key Takeaways</h2>
-              <p className="text-gray-700">
+              <p className="text-[#67dcff]">
                 This section highlights the main points discussed in the article. It provides readers with a quick summary of the important concepts covered.
               </p>
               
               <h3 className="mt-8 mb-3 text-xl font-semibold text-gray-800">Detailed Analysis</h3>
-              <p className="text-gray-700">
+              <p className="text-[#67dcff]">
                 Here we dive deeper into the subject matter, exploring nuances and providing comprehensive insights that help readers understand the topic more thoroughly.
               </p>
               
-              <blockquote className="mt-8 pl-6 border-l-4 border-red-500 italic text-gray-700">
+              <blockquote className="mt-8 pl-6 border-l-4 border-red-500 italic text-[#67dcff]">
                 "This is a notable quote that emphasizes an important point from the article."
               </blockquote>
             </div>
@@ -122,7 +122,7 @@ export default function BlogDetail() {
                   <div className="max-w-5xl mx-auto">
           <button
             onClick={() => navigate("/blog")}
-            className="flex items-center gap-2 text-white p-4 rounded-lg hover:bg-gray-600 transition-colors duration-300 bg-gradient-to-r from-gray-700 to-gray-900"
+            className="flex items-center gap-2 text-white p-4 rounded-lg hover:bg-gray-600 transition-colors duration-300 bg-gradient-to-r from-[#587dff] to-[#1f40b8]"
           >
             <ArrowLeft size={20} />
             <span className="font-medium">Back to Blog</span>
