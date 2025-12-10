@@ -138,16 +138,22 @@ const ServiceSection = () => {
           })}
         </div>
 
-        {/* Bottom CTA */}
-        <div className="mt-12 sm:mt-16 text-center">
-          <div className="inline-flex items-center justify-center px-6 py-3 bg-white rounded-full shadow-md border border-gray-200">
-            <span className="text-gray-700 font-medium mr-2">Need immediate assistance?</span>
-            <Link to="/contact" className="text-[#587dff] font-bold hover:underline flex items-center gap-1">
-              Contact Us
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
+      {/* Bottom CTA */}
+<div className="mt-8 sm:mt-12 text-center px-4">
+  <div className="inline-flex flex-col sm:flex-row items-center justify-center px-4 sm:px-6 py-4 sm:py-3 bg-white rounded-xl shadow-md border border-gray-200 gap-2 sm:gap-4">
+    <span className="text-sm sm:text-base md:text-lg text-gray-700 font-medium">
+      Need immediate assistance?
+    </span>
+    <Link
+      to="/contact"
+      className="text-[#587dff] font-bold hover:underline flex items-center gap-1 text-sm sm:text-base md:text-lg"
+    >
+      Contact Us
+      <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
+    </Link>
+  </div>
+</div>
+
       </div>
     </section>
   );
