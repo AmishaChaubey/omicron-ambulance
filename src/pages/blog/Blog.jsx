@@ -20,10 +20,15 @@ export default function BlogList() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* ✅ Header */}
-<div className="relative overflow-hidden text-white mt-15 h-96 min-h-screen">
+<div
+  className="
+    relative overflow-hidden text-white mt-15
+    h-64 sm:h-80 md:h-96 lg:min-h-screen
+  "
+>
   {/* Background Image with Parallax Effect */}
-  <div 
-    className="absolute inset-0 bg-cover bg-center bg-fixed"
+  <div
+    className="absolute inset-0 bg-cover bg-center bg-no-repeat md:bg-fixed"
     style={{ backgroundImage: "url(/5.png)" }}
   >
     <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
@@ -35,20 +40,19 @@ export default function BlogList() {
     }`}
   >
     <div className="w-full text-center">
-
-
-      <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
-        Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">Blog</span>
+      <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
+        Our{" "}
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">
+          Blog
+        </span>
       </h1>
-      <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
+      <p className="text-lg sm:text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
         Explore medical stories, health tips, and ambulance service updates.
       </p>
-      
-    
     </div>
   </div>
-
 </div>
+
 
       {/* 📰 Blog Grid */}
       <main className="container mx-auto px-4 py-12">

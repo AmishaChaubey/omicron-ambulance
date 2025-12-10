@@ -90,11 +90,16 @@ export default function FuneralNavbar() {
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 sm:h-20">
 
-          <Link to="/" className="flex items-center gap-2">
-            <div className="w-32 h-12 sm:w-68 sm:h-16 overflow-hidden">
-              <img src="/Omicron.png" alt="Logo" className="w-full h-full object-contain" />
-            </div>
-          </Link>
+         <Link to="/" className="flex items-center gap-2">
+  <div className="w-36 h-14 sm:w-44 sm:h-20 overflow-hidden">
+    <img 
+      src="/Omicron.png" 
+      alt="Logo" 
+      className="w-full h-full object-contain" 
+    />
+  </div>
+</Link>
+
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-4 lg:space-x-6">

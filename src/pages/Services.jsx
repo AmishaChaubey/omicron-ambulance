@@ -107,41 +107,46 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-50">
       {/* Hero Section - New Design */}
       <div className="relative overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50">
-          <div className="absolute inset-0 opacity-30">
-            <div className="absolute top-20 left-20 w-64 h-64 bg-blue-200 rounded-full filter blur-3xl"></div>
-            <div className="absolute bottom-20 right-20 w-64 h-64 bg-purple-200 rounded-full filter blur-3xl"></div>
-          </div>
-        </div>
+  {/* Background Pattern */}
+  <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+    <div className="absolute inset-0 opacity-30">
+      <div className="absolute top-20 left-20 w-64 h-64 bg-blue-200 rounded-full filter blur-3xl"></div>
+      <div className="absolute bottom-20 right-20 w-64 h-64 bg-purple-200 rounded-full filter blur-3xl"></div>
+    </div>
+  </div>
 
-        {/* Content */}
-        <div className="relative overflow-hidden text-white mt-15 h-96 min-h-screen">
-          {/* Background Image with Parallax Effect */}
-          <div 
-            className="absolute inset-0 bg-cover bg-center bg-fixed "
-            style={{ backgroundImage: "url('/banner12.png')" }}
-          >
-            <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
-          </div>
+  {/* Content */}
+  <div className="
+      relative overflow-hidden text-white mt-15 
+      h-64 sm:h-80 md:h-96 lg:min-h-screen
+    "
+  >
+    {/* Background Image with Parallax Effect */}
+    <div
+      className="absolute inset-0 bg-cover bg-center bg-no-repeat md:bg-fixed"
+      style={{ backgroundImage: "url('/banner12.png')" }}
+    >
+      <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
+    </div>
 
-          <div
-            className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transform transition-all duration-1000 ${
-              isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
-            }`}
-          >
-            <div className="w-full text-center">
-              <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
-                Our <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]'>Services</span>
-              </h1>
+    <div
+      className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transform transition-all duration-1000 ${
+        isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+      }`}
+    >
+      <div className="w-full text-center">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
+          Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">Services</span>
+        </h1>
 
-              <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
-                Explore medical stories, health tips, and ambulance service updates.
-              </p>
-            </div>
-          </div>
-        </div>
+        <p className="text-lg sm:text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
+          Explore medical stories, health tips, and ambulance service updates.
+        </p>
       </div>
+    </div>
+  </div>
+</div>
+
 
       {/* Services Section - Grid with Centered Last Card */}
       <div className="max-w-7xl mx-auto px-6 py-20">

@@ -120,18 +120,39 @@ const faqs = [
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <div className="relative overflow-hidden text-white mt-15 h-96 min-h-screen">
-        <div className="absolute inset-0 bg-cover bg-center bg-fixed" style={{ backgroundImage: "url('/omicron banner/7.png')" }}>
-          <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
-        </div>
+    <div
+  className="
+    relative overflow-hidden text-white mt-15
+    h-64 sm:h-80 md:h-96 lg:min-h-screen
+  "
+>
+  <div
+    className="absolute inset-0 bg-cover bg-center bg-no-repeat md:bg-fixed"
+    style={{ backgroundImage: "url('/omicron banner/7.png')" }}
+  >
+    <div className="absolute inset-0 bg-gradient-to-t from-gray-900/95 via-gray-900/70 to-transparent"></div>
+  </div>
 
-        <div className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transition-all duration-1000 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"}`}>
-          <div className="w-full text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-4 font-serif drop-shadow-lg">Contact <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]'>Us</span> </h1>
-            <p className="text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">We’re Here to Help—Contact Us Anytime</p>
-          </div>
-        </div>
-      </div>
+  <div
+    className={`relative max-w-7xl mx-auto px-6 h-full flex items-center transition-all duration-1000 ${
+      isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+    }`}
+  >
+    <div className="w-full text-center">
+      <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 font-serif drop-shadow-lg">
+        Contact{" "}
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">
+          Us
+        </span>
+      </h1>
+
+      <p className="text-lg sm:text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
+        We’re Here to Help—Contact Us Anytime
+      </p>
+    </div>
+  </div>
+</div>
+
 
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

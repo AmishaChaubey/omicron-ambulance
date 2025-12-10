@@ -72,32 +72,42 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img src="/omicron banner/6.png" alt="Background" className="w-full h-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-900/70 to-gray-900/95"></div>
-        </div>
-        <div className="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
-          <motion.h1 
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 font-serif leading-tight mt-20"
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            Dignified Care in <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">Difficult Times</span>
-          </motion.h1>
-          <motion.p 
-            className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-We provide compassionate, professional funeral services with utmost respect and dignity.          </motion.p>
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 0.4 }}>
-         
-          </motion.div>
-        </div>
-      </section>
+     <section className="relative h-80 sm:h-80 md:h-96 lg:min-h-screen flex items-center justify-center overflow-hidden">
+  {/* Background Image */}
+  <div className="absolute inset-0 z-0">
+    <img
+      src="/omicron banner/6.png"
+      alt="Background"
+      className="w-full h-full object-cover"
+    />
+    <div className="absolute inset-0 bg-gradient-to-t from-gray-900/70 via-gray-900/40 to-transparent"></div>
+  </div>
+
+  {/* Content */}
+  <div className="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <motion.h1
+      className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-5 mt-10 font-serif leading-tight mt-16 sm:mt-20 drop-shadow-2xl"
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8 }}
+    >
+      Dignified Care in{" "}
+      <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">
+        Difficult Times
+      </span>
+    </motion.h1>
+
+    <motion.p
+      className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto drop-shadow-lg"
+      initial={{ opacity: 0, y: 30 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.8, delay: 0.2 }}
+    >
+      We provide compassionate, professional funeral services with utmost respect and dignity.
+    </motion.p>
+  </div>
+</section>
+
 
       {/* Who We Are Section */}
       <section className="py-12 sm:py-16 lg:py-24 bg-gray-50">
