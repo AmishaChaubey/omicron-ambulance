@@ -42,9 +42,9 @@ export default function BlogList() {
     <div className="w-full text-center">
       <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 font-serif leading-tight drop-shadow-lg">
         Our{" "}
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">
+       
           Blog
-        </span>
+     
       </h1>
       <p className="text-lg sm:text-xl text-white/90 max-w-3xl mx-auto mb-10 drop-shadow">
         Explore medical stories, health tips, and ambulance service updates.

@@ -86,15 +86,15 @@ export default function AboutPage() {
   {/* Content */}
   <div className="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
     <motion.h1
-      className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-5 mt-10 font-serif leading-tight mt-16 sm:mt-20 drop-shadow-2xl"
+      className="text-4xl sm:text-5xl md:text-6xl font-bold mb-5  font-serif leading-tight mt-16 sm:mt-20 drop-shadow-2xl"
       initial={{ opacity: 0, y: 50 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
     >
-      Dignified Care in{" "}
-      <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#67dcff] to-[#587dff]">
-        Difficult Times
-      </span>
+      About{" "}
+      
+        Us
+      
     </motion.h1>
 
     <motion.p
@@ -103,7 +103,7 @@ export default function AboutPage() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay: 0.2 }}
     >
-      We provide compassionate, professional funeral services with utmost respect and dignity.
+      Compassionate funeral services delivered with dignity.
     </motion.p>
   </div>
 </section>

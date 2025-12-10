@@ -21,8 +21,7 @@ export default function WelcomeSection() {
   }, []);
 
   return (
-    // Container remains full screen
-    <section className="relative w-full min-h-screen overflow-hidden">
+    <section className="relative w-full h-80 sm:h-80 md:h-96 lg:min-h-screen overflow-hidden">
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
@@ -30,45 +29,34 @@ export default function WelcomeSection() {
       />
       
       {/* Overlay */}
-      <div className="absolute inset-0 bg-black/60"></div>
+      <div className="absolute inset-0 bg-black/40 sm:bg-black/50 md:bg-black/60"></div>
 
-      {/* 
-        CHANGES:
-        1. Replaced `text-center` with `text-left` to left-align all text
-        2. Adjusted the container positioning to maintain responsiveness
-      */}
-      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 pt-32 pb-20 text-left mt-10">
+      {/* Content */}
+      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28 md:pt-32 pb-16 sm:pb-20 text-left">
         <div className="max-w-4xl">
-          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-white mb-6 leading-tight">
-  Standing With You in Every Moment.
-  <span className="text-gray-300 block sm:inline">24/7 Funeral & Cremation Support</span>
-</h1>
+          <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-serif text-white mb-4 sm:mb-6 leading-tight mt-3">
+            Standing With You in Every Moment.
+        
+          </h1>
 
-
-      <p className="text-base sm:text-lg md:text-xl text-white/90 mb-8 max-w-2xl">
-  During moments of loss, we stand beside you with compassion and care. 
-  Our team is available 24/7 to provide dignified and seamless funeral support.
+      <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white/90 mb-6 sm:mb-8 max-w-2xl">
+  We provide compassionate 24/7 funeral support with dignity and care.
 </p>
 
 
-        <div className="flex flex-col sm:flex-row gap-4">
-          <Link to="/services" className="w-auto">
-            <button className="w-auto px-6 py-3 bg-gradient-to-r from-[#587dff] to-[#67dcff] text-white rounded-lg font-semibold hover:bg-gray-700 transition duration-300 shadow-lg">
-              Our Services
-            </button>
-          </Link>
-          <Link to="/contact" className="w-auto">
-            <button className="w-auto px-6 py-3 bg-white text-gray-800 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-lg flex items-center justify-center gap-2">
-              <Phone className="w-5 h-5" />
-              Contact Us
-            </button>
-          </Link>
-        </div>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <Link to="/contact" className="w-auto">
+              <button className="w-auto px-5 py-2 sm:px-6 sm:py-3 bg-gradient-to-r from-[#587dff] to-[#67dcff] text-white rounded-lg font-semibold hover:bg-gray-700 transition duration-300 shadow-lg text-sm sm:text-base">
+                Contact Us
+              </button>
+            </Link>
+          
+          </div>
         </div>
       </div>
 
-      {/* Pagination Dots - remain centered */}
-      <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex gap-2">
+      {/* Pagination Dots */}
+      <div className="absolute bottom-4 sm:bottom-6 left-1/2 transform -translate-x-1/2 flex gap-2">
         {images.map((_, idx) => (
           <button
             key={idx}
